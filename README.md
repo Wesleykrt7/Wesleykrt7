@@ -33,6 +33,9 @@ Une mission d'audit complète sur une PME fictive : **registre des risques**, **
 ### 🛡️ [Homelab cybersécurité : Blue Team & Red Team](https://github.com/Wesleykrt7/homelab-cybersecurite)
 Mon labo isolé pour détecter et comprendre les attaques : **Wazuh** (SIEM), **Suricata**, **Wireshark**, **pfSense**, **TheHive** côté défense ; **Kali**, **Nmap**, **Metasploit**, **Burp Suite** côté attaque éthique. Avec aussi un **lab cloud** (serveur Linux durci sur Oracle Cloud) et un volet **IA & sécurité** (audit de code par IA, SOC augmenté). Chaque lab est relié à **ISO 27001**, à l'**ANSSI** et à **MITRE ATT&CK**.
 
+### 💻 [Modern Workplace Lab : Intune, Entra ID & Microsoft 365](https://github.com/Wesleykrt7/modern-workplace-lab)
+Gestion moderne des postes dans le cloud : identités et **accès conditionnel** avec **Entra ID**, conformité et déploiement des postes avec **Intune**, protection avec **Defender for Endpoint**. Le prolongement de mon expérience terrain en Modern Workplace.
+
 **Travaux pratiques d'école :** [TP_ProgC](https://github.com/Wesleykrt7/TP_ProgC) (C) · [Flask_Projet_SQLite](https://github.com/Wesleykrt7/Flask_Projet_SQLite) (Python / Flask) · [5MCSI_Métriques](https://github.com/Wesleykrt7/5MCSI_Metriques) · [NFA040_Séance1](https://github.com/Wesleykrt7/NFA040_Seance1)
 
 ## 📫 Me contacter
