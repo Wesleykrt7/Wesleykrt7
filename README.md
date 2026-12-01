@@ -1,0 +1,35 @@
+# Bonjour, je suis Wesley 👋
+
+**Étudiant en Mastère Cybersécurité Réseau & Cloud à l'Efrei Paris, en recherche d'alternance.**
+
+Je m'oriente vers la **cybersécurité défensive** : la **GRC / l'audit de sécurité** en priorité, puis l'**analyse SOC**, en m'appuyant sur une base en systèmes, réseau et cloud.
+
+## 🎯 Ce que je recherche
+
+- Une **alternance** en **GRC / Audit sécurité**, **Analyste SOC** ou **Cloud / SysOps**
+- Une équipe où apprendre par la pratique, sur des cas réels
+
+## 🧑‍💻 Mon parcours
+
+- **Mastère Cybersécurité Réseau & Cloud**, Efrei Paris
+- **Expérience terrain en Cloud / SysOps et Modern Workplace** : accompagnement des utilisateurs à tous les niveaux de l'entreprise
+
+## 🛠️ Domaines pratiqués en laboratoire personnel (homelab)
+
+| Domaine | Ce que j'ai pratiqué |
+|---|---|
+| 🖥️ Systèmes | Serveurs Windows et Linux |
+| 🌐 Réseau | VLAN, routage, commutation |
+| 🛡️ Cybersécurité / SOC | Supervision et analyse de sécurité |
+| ☁️ Cloud / Web | Déploiement d'une application web, services cloud |
+
+## 📂 Projets
+
+> 🚧 **Documentation en cours** : chaque projet de mon homelab est publié ici avec son objectif, son architecture, les étapes suivies et ce que j'en ai retenu.
+
+**Travaux pratiques d'école :** [TP_ProgC](https://github.com/Wesleykrt7/TP_ProgC) (C) · [Flask_Projet_SQLite](https://github.com/Wesleykrt7/Flask_Projet_SQLite) (Python / Flask) · [5MCSI_Métriques](https://github.com/Wesleykrt7/5MCSI_Metriques) · [NFA040_Séance1](https://github.com/Wesleykrt7/NFA040_Seance1)
+
+## 📫 Me contacter
+
+<!-- Ajouter ici : lien LinkedIn et adresse e-mail professionnelle -->
+Ouvert aux échanges sur l'alternance, la GRC et le SOC.
