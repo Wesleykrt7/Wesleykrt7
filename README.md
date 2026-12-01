@@ -27,6 +27,9 @@ Je m'oriente vers la **cybersécurité défensive** : la **GRC / l'audit de séc
 
 > 🚧 **Documentation en cours** : chaque projet de mon homelab est publié ici avec son objectif, son architecture, les étapes suivies et ce que j'en ai retenu.
 
+### 🛡️ [Homelab cybersécurité : Blue Team & Red Team](https://github.com/Wesleykrt7/homelab-cybersecurite)
+Mon labo isolé pour détecter et comprendre les attaques : **Wazuh** (SIEM), **Suricata**, **Wireshark**, **pfSense**, **TheHive** côté défense ; **Kali**, **Nmap**, **Metasploit**, **Burp Suite** côté attaque éthique. Chaque lab est relié à **ISO 27001**, à l'**ANSSI** et à **MITRE ATT&CK**.
+
 **Travaux pratiques d'école :** [TP_ProgC](https://github.com/Wesleykrt7/TP_ProgC) (C) · [Flask_Projet_SQLite](https://github.com/Wesleykrt7/Flask_Projet_SQLite) (Python / Flask) · [5MCSI_Métriques](https://github.com/Wesleykrt7/5MCSI_Metriques) · [NFA040_Séance1](https://github.com/Wesleykrt7/NFA040_Seance1)
 
 ## 📫 Me contacter
